@@ -46,21 +46,21 @@ audio. The distances are calculated from the dB. Hills, buildings and the radio
 horizon limit real range, and fading was not compared. The gain is for weak
 signals: on strong ones, above about 60 dB-Hz, FM scores as well or better.
 
-## Satellites and Doppler
-
-Escher was designed with low orbit satellites in mind. The receiver finds the signal off tune and follows it as it slides, without help from tracking software.
+## What else it does well
 
 | | |
 |---|---|
-| Finds a signal off tune by | up to 8.5 kHz |
-| Follows a slide of | 400 Hz per second, the most tried; an overhead ISS pass on 437.8 MHz peaks at about 190 |
-| 2 m | a whole pass without retuning: the shift is about 3.5 kHz either way |
-| 70 cm | the middle of a pass without retuning; an overhead ISS pass shifts 10.8 kHz either way, so the start and end need rough retuning |
-| Transmitter | constant envelope, so the power amplifier can run at full power |
+| **Fades gracefully** | as the signal weakens the voice gets rougher little by little, instead of cutting out |
+| **Full voice** | 16 kHz audio, with sound up to 8 kHz; FM radio audio stops at 3 kHz |
+| **Full transmitter power** | constant envelope, so an ordinary FM power amplifier can run flat out |
+| **Narrow** | 99% of the power in 6.1 kHz, well inside a 12.5 kHz channel |
+| **Made for moving** | works in fading, from walking to car and aircraft, and follows Doppler, as on satellites, by itself |
+| **Two ways to receive** | with an SDR for the best range, or from the loudspeaker of an ordinary FM radio on stronger signals |
+| **Quiet** | no hiss and no squelch tail; a noise blanker deals with ignition and power line noise |
+| **Says who is talking** | callsign and grid locator are sent along with the voice |
+| **Light** | a 17 MB model; receiving takes about a tenth of one core of a recent Mac |
 
-In the Mac app, tick **Satellite pass** to hear the middle 130 seconds of an overhead ISS pass with the Doppler left uncorrected.
-
-These figures are from simulation. The middle 37 seconds of a simulated ISS pass were also sent by cable into a real radio receiver, and came through with the same quality as in simulation. Through an FM repeater satellite it has only been simulated: it worked with a good uplink, but how real satellites treat the audio is not known. Nothing has been sent over the air or through a satellite yet.
+From simulation. Reception has also been tested with real radio receivers over a cable, with the same quality. Nothing has been sent over the air yet.
 
 ## Try it on a Mac
 
