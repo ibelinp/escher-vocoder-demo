@@ -18,11 +18,11 @@ This page is for listening: samples, a video and a Mac app.
 
 **[Open the listening page](https://ibelinp.github.io/escher-vocoder-demo/)** to play the video and all the samples.
 
-The video is 30 seconds: the original, then ordinary FM with 5 kHz
+The video is 31 seconds: the original, then ordinary FM with 5 kHz
 deviation, then Escher. Same transmitter power, same noise: 37 dB-Hz, where the
 noise in a 12.5 kHz channel is 2.5 times as strong as the signal.
 
-The samples are an Irish woman and a low-voiced man, at 37 and 34 dB-Hz, each as the
+The samples are a low-voiced man and a Japanese woman, at 37 and 34 dB-Hz, each as the
 original, over ordinary FM and over Escher. The files are in [audio](audio).
 
 Neither voice was used in training. The radio link is simulated.
@@ -103,7 +103,7 @@ loudness, and passed through the links above:
 
 | Voice | From |
 |---|---|
-| Irish woman | CSTR VCTK Corpus 0.92, speaker p266, sentences 002 to 004 |
+| Irish woman (in the app) | CSTR VCTK Corpus 0.92, speaker p266, sentences 002 to 004 |
 | Low-voiced man | LibriSpeech train-clean-360, speaker 7832, 7832-114468-0000 |
 | Polish man (in the app) | FLEURS, pl_pl, 5966558562634914374 |
-| Japanese woman (in the app) | FLEURS, ja_jp, 18091133708988275999 |
+| Japanese woman | FLEURS, ja_jp, 18091133708988275999 |
