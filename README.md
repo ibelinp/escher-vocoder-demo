@@ -1,6 +1,6 @@
 # Escher: hear it
 
-by Pieter Ibelings
+by Pieter Ibelings (N4IP) and Claude
 
 <img src="icon.png" width="120" align="right" alt="Escher icon">
 
