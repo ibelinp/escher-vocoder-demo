@@ -1,5 +1,7 @@
 # Escher: hear it
 
+by Pieter Ibelings
+
 <img src="icon.png" width="120" align="right" alt="Escher icon">
 
 Escher is neural digital voice for VHF and UHF radio. Speech goes out as a
