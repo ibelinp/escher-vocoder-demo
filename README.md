@@ -64,7 +64,7 @@ From simulation. Reception has also been tested with real radio receivers over a
 
 ## Try it on a Mac
 
-**[Download Escher for Mac](../../releases/latest)** (18 MB, macOS 13 or later)
+**[Download Escher for Mac](../../releases/latest)** (17 MB, macOS 13 or later)
 
 Made for Apple silicon. An Intel version is inside, but has not been tested.
 
@@ -114,12 +114,11 @@ been no listening test and no test on the air yet.
 
 Escher builds on the idea of FreeDV RADE by David Rowe and Jean-Marc Valin.
 
-The voices are CC BY 4.0, converted to 16 kHz, trimmed, brought to the same
+The voices are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), converted to 16 kHz, trimmed, brought to the same
 loudness, and passed through the links above:
 
 | Voice | From |
 |---|---|
-| Irish woman (in the app) | CSTR VCTK Corpus 0.92, speaker p266, sentences 002 to 004 |
 | Low-voiced man | LibriSpeech train-clean-360, speaker 7832, 7832-114468-0000 |
 | Polish man (in the app) | FLEURS, pl_pl, 5966558562634914374 |
 | Japanese woman | FLEURS, ja_jp, 18091133708988275999 |

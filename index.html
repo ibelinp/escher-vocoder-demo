@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Escher: hear it</title>
 <meta name="description" content="Neural digital voice for VHF/UHF radio: clear speech where FM is only noise.">
-<link rel="icon" href="icon.png">
+<link rel="icon" href="icon.png?2">
 <style>
 body{margin:0;background:#f0e9d8;color:#1b1b18;font:17px/1.5 system-ui,sans-serif}
 main{max-width:900px;margin:auto;padding:32px 16px}
@@ -15,7 +15,7 @@ a{color:#205f69} .get{display:inline-block;background:#205f69;color:#fff;padding
 .big div{background:#fff8;border-radius:10px;padding:14px;font-size:15px} .big b{display:block;font-size:28px;color:#205f69}
 .small{font-size:14px} table{border-collapse:collapse;width:100%} th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #1b1b1822;font-weight:400} td b,th b{font-weight:700}
 </style></head><body><main>
-<header><img src="icon.png" alt=""><div><h1>Escher</h1>Neural digital voice for VHF and UHF radio: clear speech where FM is only noise.</div></header>
+<header><img src="icon.png?2" alt=""><div><h1>Escher</h1>Neural digital voice for VHF and UHF radio: clear speech where FM is only noise.</div></header>
 <h2>Watch and listen</h2>
 <video controls playsinline preload="metadata" poster="demo.png?2" src="demo.mp4?2"></video>
 <p>The original, then ordinary FM with 5 kHz deviation, then Escher. Same transmitter power, same noise: 37 dB-Hz, where the noise in a 12.5 kHz channel is 2.5 times as strong as the signal.</p>
@@ -35,7 +35,7 @@ a{color:#205f69} .get{display:inline-block;background:#205f69;color:#fff;padding
 <h2>Try it on a Mac</h2>
 <p>Send your own voice through a simulated radio link, live, next to ordinary FM. For macOS 13 or later, made for Apple silicon; an Intel version is inside but has not been tested.</p>
 <p><a class="get" href="https://github.com/ibelinp/escher-vocoder-demo/releases/latest">Download Escher for Mac</a></p>
-<img class="wide" src="app.png" alt="The Escher app">
+<img class="wide" src="app.png?2" alt="The Escher app">
 <h2>How it compares</h2>
 <img class="wide" src="quality.png" alt="Speech quality against signal strength for Escher and FM">
 <p>PESQ, mean of 10 speakers, steady signal, simulated. PESQ also counts against FM that its audio stops at 3 kHz.</p>
@@ -44,5 +44,5 @@ a{color:#205f69} .get{display:inline-block;background:#205f69;color:#fff;padding
 <p>In simulation Mondrian scores ahead of FreeDV RADE V1 and V2 in all 12 conditions tested. With noise at 2 to 5 dB SNR it reaches RADE's score with <b>3 to 5 dB less signal, or 2 to 3 times less power</b>.</p>
 <table><tr><th>PESQ, higher is better</th><th>Mondrian</th><th>RADE V1</th><th>RADE V2</th></tr><tr><th>Clean</th><td><b>2.21</b></td><td>1.81</td><td>1.89</td></tr><tr><th>Noise, 5 dB SNR</th><td><b>1.95</b></td><td>1.72</td><td>1.77</td></tr><tr><th>Noise, 0 dB SNR</th><td><b>1.74</b></td><td>1.55</td><td>1.55</td></tr><tr><th>Fading, 5 dB SNR</th><td><b>1.77</b></td><td>1.54</td><td>1.59</td></tr><tr><th>Severe multipath (4 ms), 10 dB SNR</th><td><b>1.84</b></td><td>1.38</td><td>1.07</td></tr></table>
 <p class="small">Eight clips, the same simulated channel for all three, SNR in 3 kHz. Mondrian uses a wider signal: 2.4 kHz, against about 1.5 kHz for RADE V1 and 0.8 kHz for V2. There has been no listening test and no test on the air yet.</p>
-<p>Voices: LibriSpeech (speaker 7832) and FLEURS (Japanese), CC BY 4.0, processed. <a href="https://github.com/ibelinp/escher-vocoder-demo">Details and credits</a></p>
+<p>Voices: LibriSpeech (speaker 7832) and FLEURS (Japanese), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, processed. <a href="https://github.com/ibelinp/escher-vocoder-demo">Details and credits</a></p>
 </main></body></html>
