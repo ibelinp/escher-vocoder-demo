@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escher: hear it</title>
+<meta name="description" content="Neural digital voice for VHF/UHF radio: clear speech where FM is only noise.">
+<link rel="icon" href="icon.png">
+<style>
+body{margin:0;background:#f0e9d8;color:#1b1b18;font:17px/1.5 system-ui,sans-serif}
+main{max-width:900px;margin:auto;padding:32px 16px}
+header{display:flex;gap:20px;align-items:center} header img{width:96px;height:96px}
+h1{margin:0;font-size:34px} h2{margin:40px 0 8px} h3{margin:24px 0 8px;font-size:17px}
+video,.wide{width:100%;height:auto;border-radius:10px;display:block}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+figure{margin:0} figcaption{font-size:14px;margin-bottom:4px} audio{width:100%}
+a{color:#205f69} .get{display:inline-block;background:#205f69;color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600}
+</style></head><body><main>
+<header><img src="icon.png" alt=""><div><h1>Escher</h1>Neural digital voice for VHF and UHF radio: clear speech where FM is only noise.</div></header>
+<h2>Watch and listen</h2>
+<video controls playsinline preload="metadata" poster="demo.png" src="demo.mp4"></video>
+<p>The original, then ordinary FM with 5 kHz deviation, then Escher. Same transmitter power, same noise: 37 dB-Hz, where the noise in a 12.5 kHz channel is 2.5 times as strong as the signal.</p>
+<h2>Samples</h2>
+<p>The FM samples are loud noise: start with the volume low. Neither voice was used in training. The radio link is simulated.</p>
+<h3>Irish woman, 37 dB-Hz</h3><div class="row"><figure><figcaption>Original</figcaption><audio controls preload="none" src="audio/irish_woman_original.wav" aria-label="Irish woman, Original, 37 dB-Hz"></audio></figure><figure><figcaption>Ordinary FM</figcaption><audio controls preload="none" src="audio/irish_woman_37dB_fm.wav" aria-label="Irish woman, Ordinary FM, 37 dB-Hz"></audio></figure><figure><figcaption>Escher</figcaption><audio controls preload="none" src="audio/irish_woman_37dB_escher.wav" aria-label="Irish woman, Escher, 37 dB-Hz"></audio></figure></div>
+<h3>Irish woman, 34 dB-Hz</h3><div class="row"><figure><figcaption>Original</figcaption><audio controls preload="none" src="audio/irish_woman_original.wav" aria-label="Irish woman, Original, 34 dB-Hz"></audio></figure><figure><figcaption>Ordinary FM</figcaption><audio controls preload="none" src="audio/irish_woman_34dB_fm.wav" aria-label="Irish woman, Ordinary FM, 34 dB-Hz"></audio></figure><figure><figcaption>Escher</figcaption><audio controls preload="none" src="audio/irish_woman_34dB_escher.wav" aria-label="Irish woman, Escher, 34 dB-Hz"></audio></figure></div>
+<h3>Low-voiced man, 37 dB-Hz</h3><div class="row"><figure><figcaption>Original</figcaption><audio controls preload="none" src="audio/low_voiced_man_original.wav" aria-label="Low-voiced man, Original, 37 dB-Hz"></audio></figure><figure><figcaption>Ordinary FM</figcaption><audio controls preload="none" src="audio/low_voiced_man_37dB_fm.wav" aria-label="Low-voiced man, Ordinary FM, 37 dB-Hz"></audio></figure><figure><figcaption>Escher</figcaption><audio controls preload="none" src="audio/low_voiced_man_37dB_escher.wav" aria-label="Low-voiced man, Escher, 37 dB-Hz"></audio></figure></div>
+<h3>Low-voiced man, 34 dB-Hz</h3><div class="row"><figure><figcaption>Original</figcaption><audio controls preload="none" src="audio/low_voiced_man_original.wav" aria-label="Low-voiced man, Original, 34 dB-Hz"></audio></figure><figure><figcaption>Ordinary FM</figcaption><audio controls preload="none" src="audio/low_voiced_man_34dB_fm.wav" aria-label="Low-voiced man, Ordinary FM, 34 dB-Hz"></audio></figure><figure><figcaption>Escher</figcaption><audio controls preload="none" src="audio/low_voiced_man_34dB_escher.wav" aria-label="Low-voiced man, Escher, 34 dB-Hz"></audio></figure></div>
+<h2>Try it on a Mac</h2>
+<p>Send your own voice through a simulated radio link, live, next to ordinary FM. For macOS 13 or later, made for Apple silicon; an Intel version is inside but has not been tested.</p>
+<p><a class="get" href="https://github.com/ibelinp/escher-vocoder-demo/releases/latest">Download Escher for Mac</a></p>
+<img class="wide" src="app.png" alt="The Escher app">
+<h2>How it compares</h2>
+<img class="wide" src="quality.png" alt="Speech quality against signal strength for Escher and FM">
+<p>PESQ, mean of 10 speakers, steady signal, simulated. PESQ also counts against FM that its audio stops at 3 kHz.</p>
+<p>Voices: CSTR VCTK Corpus 0.92 (p266) and LibriSpeech (speaker 7832), CC BY 4.0, processed. <a href="https://github.com/ibelinp/escher-vocoder-demo">Details and credits</a></p>
+</main></body></html>

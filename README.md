@@ -14,18 +14,16 @@ This page is for listening: samples, a video and a Mac app.
 
 ## Listen
 
-[![Spectrograms of the original, ordinary FM and Escher](demo.png)](demo.mp4)
+[![Spectrograms of the original, ordinary FM and Escher](demo.png)](https://ibelinp.github.io/escher-vocoder-demo/)
 
-Click the picture for a 30-second video: the original, then ordinary FM with 5 kHz
+**[Open the listening page](https://ibelinp.github.io/escher-vocoder-demo/)** to play the video and all the samples.
+
+The video is 30 seconds: the original, then ordinary FM with 5 kHz
 deviation, then Escher. Same transmitter power, same noise: 37 dB-Hz, where the
 noise in a 12.5 kHz channel is 2.5 times as strong as the signal.
 
-| | Original | Ordinary FM | Escher |
-|---|---|---|---|
-| Irish woman, 37 dB-Hz | [WAV](audio/irish_woman_original.wav) | [WAV](audio/irish_woman_37dB_fm.wav) | [WAV](audio/irish_woman_37dB_escher.wav) |
-| Irish woman, 34 dB-Hz | | [WAV](audio/irish_woman_34dB_fm.wav) | [WAV](audio/irish_woman_34dB_escher.wav) |
-| Low-voiced man, 37 dB-Hz | [WAV](audio/low_voiced_man_original.wav) | [WAV](audio/low_voiced_man_37dB_fm.wav) | [WAV](audio/low_voiced_man_37dB_escher.wav) |
-| Low-voiced man, 34 dB-Hz | | [WAV](audio/low_voiced_man_34dB_fm.wav) | [WAV](audio/low_voiced_man_34dB_escher.wav) |
+The samples are an Irish woman and a low-voiced man, at 37 and 34 dB-Hz, each as the
+original, over ordinary FM and over Escher. The files are in [audio](audio).
 
 Neither voice was used in training. The radio link is simulated.
 
