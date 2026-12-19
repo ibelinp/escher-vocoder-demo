@@ -90,26 +90,28 @@ that its audio stops at 3 kHz.
 
 ## Mondrian, for HF
 
-Escher is the phase version of **Mondrian**, a neural voice mode for HF that will be
-released soon. Both turn speech into numbers that go straight on the air. Mondrian
-spreads them over 47 carriers in an SSB channel; Escher puts them in the phase of
-one carrier of constant strength, which is what FM transmitters need.
+Escher is the phase version of [**Mondrian**](https://ibelinp.github.io/mondrian-vocoder-demo/), a neural voice mode for HF.
+Both turn speech into numbers that go straight on the air. Mondrian spreads them over
+47 carriers in an SSB channel; Escher puts them in the phase of one carrier of constant
+strength, which is what FM transmitters need.
 
-In simulation Mondrian scores ahead of FreeDV RADE V1 and V2 in all 12 conditions
-tested. With noise at 2 to 5 dB SNR it reaches RADE's score with **3 to 5 dB less
-signal, or 2 to 3 times less power**.
+**[Hear Mondrian](https://ibelinp.github.io/mondrian-vocoder-demo/)** next to SSB and FreeDV RADE, or try its Mac app.
+
+In simulation Mondrian scores ahead of FreeDV RADE V1 and V2 from about 0 dB SNR up,
+with and without fading. With noise at 2 to 5 dB SNR it reaches RADE's score with
+**2 to 5 dB less signal**. The lead is largest in fast fading. On the weakest signals
+in moderate fading, below about -2 dB, RADE V2 scores better.
 
 | PESQ, higher is better | Mondrian | RADE V1 | RADE V2 |
 |---|---|---|---|
-| Clean | 2.21 | 1.81 | 1.89 |
-| Noise, 5 dB SNR | 1.95 | 1.72 | 1.77 |
-| Noise, 0 dB SNR | 1.74 | 1.55 | 1.55 |
-| Fading, 5 dB SNR | 1.77 | 1.54 | 1.59 |
-| Severe multipath (4 ms), 10 dB SNR | 1.84 | 1.38 | 1.07 |
+| No noise | **2.30** | 1.85 | 1.98 |
+| Noise, 5 dB SNR | **2.04** | 1.75 | 1.83 |
+| Noise, 0 dB SNR | **1.77** | 1.53 | 1.60 |
+| Moderate fading, 5 dB SNR | **1.81** | 1.56 | 1.63 |
+| Fast fading, 10 dB SNR | **1.85** | 1.43 | 1.08 |
+| Moderate fading, -4 dB SNR | 1.15 | 1.10 | **1.24** |
 
-Eight clips, the same simulated channel for all three, SNR in 3 kHz. Mondrian uses a
-wider signal: 2.4 kHz, against about 1.5 kHz for RADE V1 and 0.8 kHz for V2. There has
-been no listening test and no test on the air yet.
+Wideband PESQ, 10 speakers, the same simulated channel and average power for all three, SNR in 3 kHz. Moderate fading is 1 Hz with paths 2 ms apart, fast fading 2 Hz and 4 ms. RADE V2 is still in beta test. Mondrian uses a wider signal: 2.4 kHz, against about 1.5 kHz for RADE V1 and 0.8 kHz for V2. There has been no listening test and no test on the air yet.
 
 ## Credits
 
