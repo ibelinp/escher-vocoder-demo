@@ -46,6 +46,22 @@ audio. The distances are calculated from the dB. Hills, buildings and the radio
 horizon limit real range, and fading was not compared. The gain is for weak
 signals: on strong ones, above about 60 dB-Hz, FM scores as well or better.
 
+## Satellites and Doppler
+
+Escher was designed with low orbit satellites in mind. The receiver finds the signal off tune and follows it as it slides, without help from tracking software.
+
+| | |
+|---|---|
+| Finds a signal off tune by | up to 8.5 kHz |
+| Follows a slide of | 400 Hz per second, the most tried; an overhead ISS pass on 437.8 MHz peaks at about 190 |
+| 2 m | a whole pass without retuning: the shift is about 3.5 kHz either way |
+| 70 cm | the middle of a pass without retuning; an overhead ISS pass shifts 10.8 kHz either way, so the start and end need rough retuning |
+| Transmitter | constant envelope, so the power amplifier can run at full power |
+
+In the Mac app, tick **Satellite pass** to hear the middle 130 seconds of an overhead ISS pass with the Doppler left uncorrected.
+
+These figures are from simulation. The middle 37 seconds of a simulated ISS pass were also sent by cable into a real radio receiver, and came through with the same quality as in simulation. Through an FM repeater satellite it has only been simulated: it worked with a good uplink, but how real satellites treat the audio is not known. Nothing has been sent over the air or through a satellite yet.
+
 ## Try it on a Mac
 
 **[Download Escher for Mac](../../releases/latest)** (18 MB, macOS 13 or later)
