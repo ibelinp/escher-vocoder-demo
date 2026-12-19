@@ -10,7 +10,8 @@ It is a neural autoencoder: one network turns speech into 44 numbers every 30 ms
 those numbers steer the FM signal directly, and a second network turns what is
 received back into speech. There is no bitstream.
 
-This page is for listening: samples, a video and a Mac app.
+This page is for listening: samples, a video and a Mac app. The code and the trained
+weights are in [escher-vocoder](https://github.com/ibelinp/escher-vocoder), MIT license.
 
 ## Listen
 
