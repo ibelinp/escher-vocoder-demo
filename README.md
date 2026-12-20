@@ -7,6 +7,8 @@ by Pieter Ibelings (N4IP) and Claude
 Escher is neural digital voice for VHF and UHF radio. Speech goes out as a
 constant-envelope signal that an FM transmitter can send, and comes back as
 clear speech at signal levels where ordinary FM is only noise.
+It is made to sound like the person talking, without the robotic, buzzy
+sound common in digital vocoders.
 
 It is a neural autoencoder: one network turns speech into 44 numbers every 30 ms,
 those numbers steer the FM signal directly, and a second network turns what is
