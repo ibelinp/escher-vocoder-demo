@@ -98,12 +98,13 @@ that its audio stops at 3 kHz.
 
 ## Mondrian, for HF
 
-Escher is the phase version of [**Mondrian**](https://ibelinp.github.io/mondrian-vocoder-demo/), a neural voice mode for HF.
+Escher is based on [**Mondrian**](https://ibelinp.github.io/mondrian-vocoder-demo/), a neural voice mode for HF.
 Both turn speech into numbers that go straight on the air. Mondrian spreads them over
 47 carriers in an SSB channel; Escher puts them in the phase of one carrier of constant
 strength, which is what FM transmitters need.
 
 **[Hear Mondrian](https://ibelinp.github.io/mondrian-vocoder-demo/)** next to SSB and FreeDV RADE, or try its Mac app.
+The code is in [mondrian-vocoder](https://github.com/ibelinp/mondrian-vocoder).
 
 In simulation Mondrian scores ahead of FreeDV RADE V1 and V2 from about 0 dB SNR up,
 with and without fading. With noise at 2 to 5 dB SNR it reaches RADE's score with
