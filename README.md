@@ -83,6 +83,12 @@ link, live:
 
 The app transmits nothing and sends nothing over the network.
 
+## Current version
+
+**Escher 1, weights 1.0** (19 December 2026), in the app and in the library. Stations using
+Escher 1 can talk to each other, whatever the version of their app. The number changes only
+when old and new no longer understand each other: [weights and compatibility](https://github.com/ibelinp/escher-vocoder#weights-and-compatibility).
+
 ## How it compares
 
 ![Speech quality against signal strength](quality.png)
