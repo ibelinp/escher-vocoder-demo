@@ -1,4 +1,4 @@
-# Escher: hear it
+# Escher v1.0: hear it
 
 by Pieter Ibelings (N4IP) and Claude
 
@@ -85,7 +85,7 @@ The app transmits nothing and sends nothing over the network.
 
 ## Current version
 
-**Escher 1, weights 1.0** (19 December 2026), in the app and in the library. Stations using
+**Escher v1.0** (signal Escher 1, weights 1.0, 19 December 2026), in the app and in the library. Stations using
 Escher 1 can talk to each other, whatever the version of their app. The number changes only
 when old and new no longer understand each other: [weights and compatibility](https://github.com/ibelinp/escher-vocoder#weights-and-compatibility).
 
