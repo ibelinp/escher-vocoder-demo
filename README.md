@@ -69,7 +69,7 @@ From simulation. Reception has also been tested with real radio receivers over a
 
 ## Try it on a Mac
 
-**[Download Escher for Mac](../../releases/latest)** (17 MB, macOS 13 or later)
+**[Download Escher for Mac](../../releases/latest)** (21 MB, macOS 13 or later)
 
 Made for Apple silicon. An Intel version is inside, but has not been tested.
 
